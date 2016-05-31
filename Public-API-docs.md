@@ -22,7 +22,6 @@ Obtain Salt-y-Meter rankings.
     "name": "Sendo",
     "rank": 2,
     "score": 28
-  },
-  ...
+  }
 }
 ```
