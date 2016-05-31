@@ -9,11 +9,20 @@ Obtain current app version.
 
 ---
 
-##### `api/v1/player/{name}/salt` `0.4`
-Obtain player's Salt-y-Meter score and rank.
+##### `api/v1/salt` `0.4`
+Obtain Salt-y-Meter rankings.
 ```json
-{
-  "score": 32,
-  "rank": 2
+[
+  {
+    "name": "RY",
+    "rank": 1,
+    "score": 32
+  },
+  {
+    "name": "Sendo",
+    "rank": 2,
+    "score": 28
+  },
+  ...
 }
 ```
