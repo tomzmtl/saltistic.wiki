@@ -1,4 +1,4 @@
-##### `api/v1/version`
+##### `api/v1/version` `0.4`
 Obtain current app version.
 ```json
 {
@@ -9,7 +9,7 @@ Obtain current app version.
 
 ---
 
-##### `api/v1/player/{name}/salt`
+##### `api/v1/player/{name}/salt` `0.4`
 Obtain player's Salt-y-Meter score and rank.
 ```json
 {
