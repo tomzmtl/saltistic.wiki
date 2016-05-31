@@ -23,5 +23,5 @@ Obtain Salt-y-Meter rankings.
     "rank": 2,
     "score": 28
   }
-}
+]
 ```
